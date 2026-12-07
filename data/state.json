@@ -66,9 +66,10 @@
     "https://www.opobusca.com/convocatorias/administrativo/valdestillas-valladolid/127759": true,
     "https://www.opobusca.com/convocatorias/tecnico-de-igualdad/diputacion-provincial-de-palencia-palencia/128213": true,
     "https://www.valladolid.gob.es/es/tablon-oficial/ayuntamiento-valladolid-tablon-oficial/convocatoria-mediante-comision-servicios-voluntaria-puesto-13579b": true,
-    "https://www.valladolid.gob.es/es/tablon-oficial/ayuntamiento-valladolid-tablon-oficial/convocatoria-mediante-comision-servicios-voluntaria-puesto-135942": true
+    "https://www.valladolid.gob.es/es/tablon-oficial/ayuntamiento-valladolid-tablon-oficial/convocatoria-mediante-comision-servicios-voluntaria-puesto-135942": true,
+    "https://www.opobusca.com/convocatorias/tecnico-de-empleo-e-insercion-sociolaboral/palencia-palencia/128926": true
   },
   "adif": "https://www.adif.es/empresas-y-contratacion/normativa-tecnica",
-  "opobusca": "https://www.opobusca.com/convocatorias/tecnico-de-igualdad/diputacion-provincial-de-palencia-palencia/128213",
+  "opobusca": "https://www.opobusca.com/convocatorias/tecnico-de-empleo-e-insercion-sociolaboral/palencia-palencia/128926",
   "_matcher_version": "2026-08-08-v2"
 }
